@@ -178,3 +178,9 @@ footer{background:rgba(253,234,243,.72);backdrop-filter:blur(2px)}
 @media(max-width:1100px){.about-hero.v2 .photo-fan .about-portrait{width:250px}.about-hero.v2 .photo-fan .about-portrait figcaption{font-size:12px}}
 @media(max-width:700px){.about-hero.v2 .photo-fan{justify-content:flex-start}.about-hero.v2 .photo-fan .about-portrait{width:56vw;padding:14px;margin:0 -8px 50px 0}.about-hero.v2 .photo-fan .about-portrait figcaption{font-size:10px}.about-hero.v2 .about-now{width:36vw;margin-top:40px}}
 @media(max-width:700px){.about-hero.v2 .about-now figcaption{font-size:11px;white-space:nowrap}}
+
+.cssa-photo{margin:0;background:#fff;border:1px solid var(--line);border-radius:22px;padding:12px 12px 8px;box-shadow:0 14px 30px #ad467620;transform:rotate(-1.2deg)}
+.cssa-photo img{display:block;width:100%;height:auto;border-radius:14px}
+.cssa-photo figcaption{font-family:var(--serif);font-size:15px;color:var(--muted);text-align:center;padding:9px 0 3px}
+.project-image .cssa-photo{align-self:center}
+.case-art>.cssa-photo{max-width:900px;margin:0 auto}
