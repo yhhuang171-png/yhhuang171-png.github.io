@@ -184,3 +184,6 @@ footer{background:rgba(253,234,243,.72);backdrop-filter:blur(2px)}
 .cssa-photo figcaption{font-family:var(--serif);font-size:15px;color:var(--muted);text-align:center;padding:9px 0 3px}
 .project-image .cssa-photo{align-self:center}
 .case-art>.cssa-photo{max-width:900px;margin:0 auto}
+
+.cssa-illus{width:100%;background:#fce3ee;border-radius:inherit;display:flex;align-items:center;justify-content:center;padding:4%}
+.cssa-illus svg{width:100%;height:auto;display:block}
