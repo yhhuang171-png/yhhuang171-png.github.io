@@ -149,3 +149,14 @@ footer{background:rgba(253,234,243,.72);backdrop-filter:blur(2px)}
 @media(max-width:700px){.about-now{position:relative;right:auto;bottom:auto;margin:-40px 0 0 auto;width:180px}body{background-attachment:scroll}}
 .photo-pair .about-portrait figcaption{font-size:14px;white-space:nowrap}
 @media(max-width:700px){.about-now{margin:-6px 0 0 auto}}
+
+.about-now{width:200px;bottom:-120px}
+.photo-pair{padding-bottom:110px}
+@media(max-width:700px){.about-now{bottom:auto;width:170px}.photo-pair{padding-bottom:20px}}
+
+.wordmark{display:inline-flex;align-items:center;gap:8px}
+.logo-head{width:34px;height:34px;display:block;transform:rotate(-6deg);transition:transform .2s}
+.wordmark:hover .logo-head{transform:rotate(6deg) scale(1.08)}
+@media(max-width:700px){.logo-head{width:28px;height:28px}}
+.wordmark{gap:0}.logo-head{margin-right:8px}
+@media(max-width:700px){.logo-head{margin-right:5px}}
