@@ -135,3 +135,17 @@ a.ext{color:var(--red);border-bottom:1px solid var(--red)}
 .key-insight p{font-size:26px;line-height:1.35;font-weight:600;color:var(--ink);margin:10px 0 0;letter-spacing:-.3px}
 .key-insight em{font-style:normal;color:var(--red);background:linear-gradient(transparent 62%,#fde3ee 62%)}
 @media(max-width:700px){.key-insight p{font-size:21px}.key-insight{padding:20px}}
+
+/* Crayon background (v3) */
+:root{--muted:#5f4f57}
+body{background:linear-gradient(rgba(255,247,250,.55),rgba(255,247,250,.55)),url('assets/crayon-background.jpg') center top/cover fixed}
+body::before{display:none}
+footer{background:rgba(253,234,243,.72);backdrop-filter:blur(2px)}
+.photo-pair{position:relative;align-self:start;padding-bottom:40px}
+.photo-pair .about-portrait{max-width:330px}
+.about-now{position:absolute;right:-6px;bottom:-34px;width:210px;margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:10px 10px 6px;transform:rotate(4deg);box-shadow:0 14px 30px #ad467626}
+.about-now img{display:block;width:100%;height:auto;border-radius:10px}
+.about-now figcaption{font-family:var(--serif);font-size:14px;text-align:center;margin-top:6px;color:var(--muted)}
+@media(max-width:700px){.about-now{position:relative;right:auto;bottom:auto;margin:-40px 0 0 auto;width:180px}body{background-attachment:scroll}}
+.photo-pair .about-portrait figcaption{font-size:14px;white-space:nowrap}
+@media(max-width:700px){.about-now{margin:-6px 0 0 auto}}
