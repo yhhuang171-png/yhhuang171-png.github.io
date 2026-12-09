@@ -187,3 +187,5 @@ footer{background:rgba(253,234,243,.72);backdrop-filter:blur(2px)}
 
 .cssa-illus{width:100%;background:#fce3ee;border-radius:inherit;display:flex;align-items:center;justify-content:center;padding:4%}
 .cssa-illus svg{width:100%;height:auto;display:block}
+
+.about-contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:15px}.about-contact .button{margin-top:0}.about-contact .button.secondary:hover{background:var(--red);border-color:var(--red);color:#fff}
