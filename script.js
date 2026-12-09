@@ -19,3 +19,5 @@
  }));
  reset.addEventListener('click',()=>{st.textContent='Waiting for review';st.className='sc-status';item.classList.remove('sc-struck');btn.textContent='Review';res.hidden=true;prog.textContent='1 auto-passed · 1 waiting for review. Lean results appear once every red or yellow hypothesis is resolved.';});
 })();
+
+document.addEventListener('click',function(e){var b=e.target.closest('.copy-email');if(!b)return;var t=b.getAttribute('data-copy'),st=b.parentNode.querySelector('.copy-status');function ok(){if(st){st.textContent='Copied!';setTimeout(function(){st.textContent=''},2000)}}function fb(){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(x){if(st)st.textContent='Press Ctrl/Cmd+C'}document.body.removeChild(a)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb)}else{fb()}});
