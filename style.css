@@ -48,3 +48,12 @@ nav a[aria-current="page"]{color:var(--red)}
 .guide .speech-bubble::after{content:"";position:absolute;right:-9px;bottom:12px;width:14px;height:14px;background:#fff;border-right:2px solid #ed8cba;border-bottom:2px solid #ed8cba;transform:rotate(-45deg)}
 .guide img{width:84px;height:auto;flex:none;filter:drop-shadow(0 3px 6px #ad467633)}
 @media(max-width:1100px){.guide{position:static;margin:0 0 25px;max-width:none}}
+
+/* Link preview cards */
+.link-card{display:grid;grid-template-columns:200px 1fr;gap:18px;align-items:center;border:1px solid var(--line);border-radius:16px;background:#fff;padding:10px;margin:14px 0 22px;max-width:620px;transition:transform .2s,box-shadow .2s;text-decoration:none}
+.link-card:hover{transform:translateY(-2px);box-shadow:0 10px 24px #ad467622;color:inherit}
+.link-card img{width:200px;height:120px;object-fit:cover;object-position:top left;border-radius:10px;border:1px solid #f3d5e3;display:block}
+.link-card b{display:block;font-size:15px;line-height:1.35;color:var(--ink)}.link-card small{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.link-card .go{color:var(--red);font-size:13px;font-weight:600;margin-top:8px;display:block}
+a.ext{color:var(--red);border-bottom:1px solid var(--red)}
+@media(max-width:700px){.link-card{grid-template-columns:1fr}.link-card img{width:100%;height:150px}}
