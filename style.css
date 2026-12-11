@@ -188,5 +188,14 @@ footer{background:rgba(253,234,243,.72);backdrop-filter:blur(2px)}
 .cssa-illus{width:100%;background:#fce3ee;border-radius:inherit;display:flex;align-items:center;justify-content:center;padding:4%}
 .cssa-illus svg{width:100%;height:auto;display:block}
 
-.about-contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:15px}.about-contact .button{margin-top:0}.about-contact .button.secondary:hover{background:var(--red);border-color:var(--red);color:#fff}
-.about-email{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:14px 0 0;font-size:15px;color:var(--muted)}.about-email .addr{user-select:all;color:var(--ink)}.copy-email{background:#fff;border:1px solid var(--line);border-radius:20px;padding:4px 14px;font-size:13px;color:var(--ink)}.copy-email:hover{border-color:var(--red);color:var(--red)}.copy-status{font-size:13px;color:var(--red)}
+.card-stat{display:flex;align-items:baseline;gap:10px;margin:18px 0 0}
+.card-stat strong{font-size:30px;letter-spacing:-1px;color:var(--red);line-height:1}
+.card-stat span{font-size:14px;color:var(--muted)}
+.card-links{display:flex;flex-wrap:wrap;gap:24px;align-items:center}
+.text-link.secondary{border-bottom-color:var(--line);color:var(--muted)}
+.text-link.secondary:hover{color:var(--red);border-bottom-color:var(--red)}
+.stat-note{font-size:14px;color:var(--muted)}
+@media(min-width:701px){.case-meta:has(> div:nth-child(4)){grid-template-columns:1fr 1fr 1.4fr 1fr}}
+.tags span{background:#fbe1ec;color:var(--red);border-color:#f1bfd3;font-weight:600}
+.tags span{background:#f6c9dc;border-color:#e9a3c2;color:#a3255a}
+.tags span{background:#fff;color:#c2306e;border:1.5px solid #c2306e;font-weight:700}
