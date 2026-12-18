@@ -245,3 +245,7 @@ footer{background:rgba(253,234,243,.72);backdrop-filter:blur(2px)}
 .paper-journal{color:#6b5a62;letter-spacing:.5px;text-transform:none;font-weight:600;font-size:12.5px}
 .paper-title{font-size:19px}
 .paper-authors{font-size:13px}
+
+/* hero: smaller name, no status pill */
+.hero{padding-top:56px}
+.hero-identity h1{font-size:clamp(44px,5.2vw,76px);line-height:1.02;margin:0 0 14px}
